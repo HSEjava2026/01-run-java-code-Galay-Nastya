@@ -1,5 +1,13 @@
 package ru.hse.labs.second;
 
+/**
+ * Создала класс Person, описывающий какие характеристики могут быть у персоны
+ *
+ * @author Анастасия
+ * @version 1.0
+ * @since 2026
+ */
+
 public class Person {
     public String name;
     public int age;
